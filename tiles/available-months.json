@@ -208,5 +208,10 @@
     "date": "2026-10",
     "condition": "moderate-el-nino",
     "nino34": 0.93
+  },
+  {
+    "date": "2026-11",
+    "condition": "moderate-el-nino",
+    "nino34": 0.96
   }
 ]
